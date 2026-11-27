@@ -25,6 +25,8 @@
 
 ## 3 面试口述版本
 
+口述内容字符数：266
+
 共享实例的算力和流量都会变，我先估算起点，再用压测找吞吐和响应时间的拐点。[指定参考资料](<ref_ Java 线程池核心线程数的配置.md>)
 
 计算型任务先按核心线程数 ≈ 本池可用核数 N 估算。假设从生产高峰监控扣除其他业务和预留算力后还有 4 核，就从 4 个线程起测。有短暂等待时也测相邻的 N+1 档。[线程数估算公式](https://engineering.zalando.com/posts/2019/04/how-to-set-an-ideal-thread-pool-size.html)
@@ -35,7 +37,7 @@
 
 ## 4 详细方案
 
-在代表性高峰窗口，用其他业务消耗的 CPU 时间除以窗口时长，估算平均占用核数。容器有 CPU 配额时，按容器可用算力扣除这部分和波动余量。同步等待只计工作线程执行任务期间被占住的时间，入队后尚未开始执行的时间单独统计。[CPU 用量口径](https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/#cpu) · [线程数估算公式](https://engineering.zalando.com/posts/2019/04/how-to-set-an-ideal-thread-pool-size.html)
+在代表性高峰窗口，先用独立进程、容器指标或对照压测区分其他业务的 CPU 用量，再用其消耗的 CPU 时间除以窗口时长，估算平均占用核数。容器有 CPU 配额时，按容器可用算力扣除这部分和波动余量。同步等待只计工作线程执行任务期间被占住的时间，入队后尚未开始执行的时间单独统计。[CPU 用量口径](https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/#cpu) · [线程数估算公式](https://engineering.zalando.com/posts/2019/04/how-to-set-an-ideal-thread-pool-size.html)
 
 每档把 corePoolSize 和 maximumPoolSize 设为相同的候选值，在相同负载与队列容量下比较。改用弹性池时，到达核心数后优先入队，入队失败才尝试在最大线程数范围内扩容。[Java 8 ThreadPoolExecutor](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ThreadPoolExecutor.html) · [队列容量](</D:/000/sources/eas/002_消费记录分库分表、不停机数据迁移、ES 改造/024_在线历史迁移_并发限流_任务队列容量.md:1>) · [任务提交与扩容](</D:/000/sources/eas/002_消费记录分库分表、不停机数据迁移、ES 改造/025_在线历史迁移_并发限流_任务队列容量_任务提交与线程扩容.md:1>)
 
@@ -53,14 +55,14 @@
 
 ## 6 整理进度
 
-整理时间：2026-11-27 15:50
+整理时间：2026-11-27 17:05
 
-当前阶段：已核对问题条目和口述
+当前阶段：已完成本轮文档核对
 
-本次工作：对照导航核对问题、考点、答题范围及候选理由，检查面试口述及本地引用
+本次工作：核对计算与阻塞场景公式，区分实例用量与其他业务的 CPU 归属
 
 待补依据：无新增事项
 
-下次继续：全文逐节复核和来源验证尚待完成。
+后续核验：现场数据、演练和实际配置以取得的项目记录为准。
 
-本轮完整整理次数：0
+本轮完整整理次数：1
