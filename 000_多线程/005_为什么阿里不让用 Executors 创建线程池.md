@@ -44,7 +44,7 @@ Executors.newWorkStealingPool(parallelism) 创建 ForkJoinPool，通过多个队
 
 普通任务可显式构造 ThreadPoolExecutor，配置线程数上限、有界队列、线程工厂和拒绝策略；调度任务还需限制提交规模。关键是控制资源并验证参数，单纯换成构造方法并不能保证安全。
 
-[详细说明](<D:/000/sources/eas/002_消费记录分库分表、不停机数据迁移、ES 改造/018_不停机数据迁移_在线历史迁移_线程池_为什么阿里不让用 Executors 创建线程池？.md:49>)
+[详细说明](<D:/000/sources/eas/002_消费记录分库分表、不停机数据迁移、ES 改造/011_不停机数据迁移_在线历史迁移.md#migration-4-3-1>)
 
 ## 3 详细方案
 

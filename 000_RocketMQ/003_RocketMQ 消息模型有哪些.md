@@ -1,5 +1,5 @@
 基于spring boot 2.7.18 集成 org.apache.rocketmq:rocketmq-client:5.2.0 说明。
-# RocketMQ 的消息模型有哪些？
+# RocketMQ 的消息模型有哪些
 
 这里的“消息模型”是指消息如何分配给 Consumer，主要有集群消费和广播消费两种。
 

@@ -1,4 +1,4 @@
-## RocketMQ 推模式的工作机制是什么？基于 RocketMQ 4.9.7 说明。基于spring boot 2.7.18 集成 org.apache.rocketmq:rocketmq-client:5.2.0 说明。
+
 
 整体上，主要流程可以概括为：
 
