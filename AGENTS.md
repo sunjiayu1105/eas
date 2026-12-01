@@ -32,9 +32,9 @@ Markdown 文档的一级标题必须与文档名称保持一致；比较时忽�
 
 每次修改 `D:/000/sources/eas` 或 `C:/Users/Administrator/.codex/skills` 下的文件，完成必要验证后，都要在变更文件所属的 Git 仓库提交本次修改。推送前，核对该仓库的远程地址和当前分支状态，再将提交推送到对应的远程仓库。
 
-## 7 面试材料文档复核
+## 7 Java 面试材料修改规则
 
-每次新增或修改面试材料后，执行[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:5)。
+每次修改已有的 Java 面试材料前，先读取 [java-interview-general-rules](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md)，并按其中规定的时点执行适用于本次修改的规则。
 
 # 技术栈与版本
 
