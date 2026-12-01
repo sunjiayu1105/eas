@@ -75,7 +75,7 @@ binlog_row_image=FULL
 | Canal Adapter | TCP 模式，配置 `canal.tcp.zookeeper.hosts`，注释直连 `canal.tcp.server.host`，修改后重启 | 参考文章正文未明确 Adapter 进程数量、进程主备和自身故障接管方式 |
 | 失败配置 | `retries: 5`、`terminateOnException: true` | 5 次含首次；异常耗尽后回退并关闭对应任务同步开关；404 只记日志的缺口仍待处理 |
 
-**参考来源与适配边界：** Server 的 3 节点、ZooKeeper 选主和每台 Server 添加集群配置，参考 [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](999_Canal%20同步%20MySQL%20binlog%20到%20ES_%E5%8F%82%E8%80%83%E6%96%87%E7%AB%A0.md)“HA 模式 / canal-deployer 部署”；Adapter 的 TCP、ZooKeeper 地址、注释直连、`retries: 5` 和重启步骤，参考同文“canal-adapter 部署”。文章为 Canal 1.1.6 示例，项目技术栈按 `AGENTS.md` 的 Canal 1.1.7 执行；本地配置模式沿用 007，ES 处理和 ack 细节由 008 负责。
+**参考来源与适配边界：** Server 的 3 节点、ZooKeeper 选主和每台 Server 添加集群配置，参考 [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](tmp/canal-1.1.6-review/before/002_消费记录分库分表、双写与ES%20改造（15）/999_Canal%20同步%20MySQL%20binlog%20到%20ES_参考文章.md)“HA 模式 / canal-deployer 部署”；Adapter 的 TCP、ZooKeeper 地址、注释直连、`retries: 5` 和重启步骤，参考同文“canal-adapter 部署”。文章为 Canal 1.1.6 示例，项目技术栈按 `AGENTS.md` 的 Canal 1.1.7 执行；本地配置模式沿用 007，ES 处理和 ack 细节由 008 负责。
 
 ```yaml
 # Adapter 接入配置示意；实际发行包加载和地址须核对
@@ -244,7 +244,7 @@ Canal Server 读取并解析已提交的 binlog，Canal Adapter 按映射生成 
 | 异常耗尽 | 注入会传递到消费循环的异常，核对最多 5 次尝试（含首次）、rollback 和对应 destination 同步开关是否关闭；不把它表述为自动停止 Adapter 进程 |
 | 404 分支 | 单独核对 `NOT_FOUND` 失败子项是否只记日志、是否错误确认批次及后续处置；该缺口不能由 `retries: 5` 自动解决 |
 
-**验收来源：** Server/ZooKeeper 故障转移和 Adapter 接入思路参考 [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](999_Canal%20同步%20MySQL%20binlog%20到%20ES_%E5%8F%82%E8%80%83%E6%96%87%E7%AB%A0.md) 的 HA 章节；MySQL 源实例、GTID 和 binlog 连续性沿用本文规则；重试、rollback、同步开关和 404 行为依据 007、008、010 中引用的 Canal 1.1.7 源码。以上检查尚未执行。
+**验收来源：** Server/ZooKeeper 故障转移和 Adapter 接入思路参考 [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](tmp/canal-1.1.6-review/before/002_消费记录分库分表、双写与ES%20改造（15）/999_Canal%20同步%20MySQL%20binlog%20到%20ES_参考文章.md) 的 HA 章节；MySQL 源实例、GTID 和 binlog 连续性沿用本文规则；重试、rollback、同步开关和 404 行为依据 007、008、010 中引用的 Canal 1.1.7 源码。以上检查尚未执行。
 
 ### 6. 已核实内容与待确认事项
 

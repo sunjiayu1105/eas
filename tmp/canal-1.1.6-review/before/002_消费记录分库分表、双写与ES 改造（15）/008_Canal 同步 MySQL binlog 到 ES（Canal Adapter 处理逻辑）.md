@@ -96,9 +96,9 @@ Canal Instance 是 Server 内的一项 Binlog 订阅与解析任务。`db0`、`d
 
 Server 配置入口按 007 统一为本地配置：3 台 Server 分别读取本地 `canal.properties`，并为 db0、db1 加载各自的 `instance.properties`。下方展示的是本地 Server 配置属性片段。Adapter 自身继续使用本文的本地配置；其进程主备候选方案与 Server 的本地配置模式保持一致。
 
-3 台 Server 的部署数量和“每个 server 都加载同一集群配置”的组织方式，参考 [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](999_Canal%20同步%20MySQL%20binlog%20到%20ES_%E5%8F%82%E8%80%83%E6%96%87%E7%AB%A0.md) 的 HA 模式和 Canal deployer 部署步骤；原文基于 Canal 1.1.6，不能直接替代项目 1.1.7 的配置核验。
+3 台 Server 的部署数量和“每个 server 都加载同一集群配置”的组织方式，参考 [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](tmp/canal-1.1.6-review/before/002_消费记录分库分表、双写与ES%20改造（15）/999_Canal%20同步%20MySQL%20binlog%20到%20ES_参考文章.md) 的 HA 模式和 Canal deployer 部署步骤；原文基于 Canal 1.1.6，不能直接替代项目 1.1.7 的配置核验。
 
-运行资格按 destination 独立协调：`db0`、`db1` 各自只保留一个活动 Server，其余 Server 等待该 destination 的接管资格。两个 destination 可以落在不同 Server 上，单个 destination 的故障切换不要求另一个同步切换。参考来源：[`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](999_Canal%20同步%20MySQL%20binlog%20到%20ES_%E5%8F%82%E8%80%83%E6%96%87%E7%AB%A0.md) 的 HA 模式故障重新选主思路；多 destination 独立切换关系为本次用户确认，实际接管仍需验证。
+运行资格按 destination 独立协调：`db0`、`db1` 各自只保留一个活动 Server，其余 Server 等待该 destination 的接管资格。两个 destination 可以落在不同 Server 上，单个 destination 的故障切换不要求另一个同步切换。参考来源：[`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](tmp/canal-1.1.6-review/before/002_消费记录分库分表、双写与ES%20改造（15）/999_Canal%20同步%20MySQL%20binlog%20到%20ES_参考文章.md) 的 HA 模式故障重新选主思路；多 destination 独立切换关系为本次用户确认，实际接管仍需验证。
 
 ```properties
 # Canal Server：公共配置片段
@@ -106,7 +106,7 @@ canal.serverMode = tcp
 canal.zkServers = zk1:2181,zk2:2181,zk3:2181
 ```
 
-这里的 3 节点 ZooKeeper 集群规模为本次已确认方案。参考来源：[`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](999_Canal%20同步%20MySQL%20binlog%20到%20ES_%E5%8F%82%E8%80%83%E6%96%87%E7%AB%A0.md) 的“HA 模式 / ZooKeeper 部署”章节（原文示例使用 3 个节点）。原文版本和参数不直接作为项目 1.1.7 的可执行配置。
+这里的 3 节点 ZooKeeper 集群规模为本次已确认方案。参考来源：[`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](tmp/canal-1.1.6-review/before/002_消费记录分库分表、双写与ES%20改造（15）/999_Canal%20同步%20MySQL%20binlog%20到%20ES_参考文章.md) 的“HA 模式 / ZooKeeper 部署”章节（原文示例使用 3 个节点）。原文版本和参数不直接作为项目 1.1.7 的可执行配置。
 
 每个任务再指定自己的 MySQL 来源：
 

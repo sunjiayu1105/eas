@@ -100,9 +100,9 @@ Canal Instance 是 Server 内的一项 Binlog 订阅与解析任务。`db0`、`d
 
 Server 配置入口按 007 统一为本地配置：3 台 Server 分别读取本地 `canal.properties`，并为 db0、db1 加载各自的 `instance.properties`。公共业务配置保持一致，`canal.register.ip` 分别填写当前 Server 可被 Adapter 访问的地址。下方展示的是补全后的本地公共配置示例；地址、发行包路径和参数生效情况仍需按环境核对。Adapter 自身继续使用本文的本地配置，并按参考文章通过 ZooKeeper 接入 Server 集群，具体连接配置见下一小节。
 
-3 台 Server 的部署数量和“每个 server 都加载同一集群配置”的组织方式，参考 [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](999_Canal%20同步%20MySQL%20binlog%20到%20ES_%E5%8F%82%E8%80%83%E6%96%87%E7%AB%A0.md) 的 HA 模式和 Canal deployer 部署步骤；原文基于 Canal 1.1.6，不能直接替代项目 1.1.7 的配置核验。
+3 台 Server 的部署数量和“每个 server 都加载同一集群配置”的组织方式，参考 [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](002_消费记录分库分表、不停机数据迁移、ES%20改造/99_参考资料/999_Canal%20同步%20MySQL%20binlog%20到%20ES_参考文章.md) 的 HA 模式和 Canal deployer 部署步骤；原文基于 Canal 1.1.6，不能直接替代项目 1.1.7 的配置核验。
 
-运行资格按 destination 独立协调：`db0`、`db1` 各自只保留一个活动 Server，其余 Server 等待该 destination 的接管资格。两个 destination 可以落在不同 Server 上，单个 destination 的故障切换不要求另一个同步切换。参考来源：[`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](999_Canal%20同步%20MySQL%20binlog%20到%20ES_%E5%8F%82%E8%80%83%E6%96%87%E7%AB%A0.md) 的 HA 模式故障重新选主思路；多 destination 独立切换关系为本次用户确认，实际接管仍需验证。
+运行资格按 destination 独立协调：`db0`、`db1` 各自只保留一个活动 Server，其余 Server 等待该 destination 的接管资格。两个 destination 可以落在不同 Server 上，单个 destination 的故障切换不要求另一个同步切换。参考来源：[`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](002_消费记录分库分表、不停机数据迁移、ES%20改造/99_参考资料/999_Canal%20同步%20MySQL%20binlog%20到%20ES_参考文章.md) 的 HA 模式故障重新选主思路；多 destination 独立切换关系为本次用户确认，实际接管仍需验证。
 
 ```properties
 # conf/canal.properties：公共配置示例，尚未部署验证
@@ -120,9 +120,9 @@ canal.file.flush.period = 1000
 canal.auto.reset.latest.pos.mode = false
 ```
 
-这里的 3 节点 ZooKeeper 集群规模为本次已确认方案。参考来源：[`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](999_Canal%20同步%20MySQL%20binlog%20到%20ES_%E5%8F%82%E8%80%83%E6%96%87%E7%AB%A0.md) 的“HA 模式 / ZooKeeper 部署”章节（原文示例使用 3 个节点）。原文版本和参数不直接作为项目 1.1.7 的可执行配置。
+这里的 3 节点 ZooKeeper 集群规模为本次已确认方案。参考来源：[`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](002_消费记录分库分表、不停机数据迁移、ES%20改造/99_参考资料/999_Canal%20同步%20MySQL%20binlog%20到%20ES_参考文章.md) 的“HA 模式 / ZooKeeper 部署”章节（原文示例使用 3 个节点）。原文版本和参数不直接作为项目 1.1.7 的可执行配置。
 
-**配置参考来源与项目适配：** 下表中的“参考文章”指 [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](999_Canal%20同步%20MySQL%20binlog%20到%20ES_%E5%8F%82%E8%80%83%E6%96%87%E7%AB%A0.md) 的“三、HA 模式”；“007”指 [`007_Canal 同步 MySQL binlog 到 ES（Canal Server 处理逻辑）.md`](007_Canal%20同步%20MySQL%20binlog%20到%20ES（Canal%20Server%20处理逻辑）.md) 的“快速入门”和“当前方案参考来源”。[CSDN 原文](https://blog.csdn.net/qq_45132989/article/details/131186939) 为参考文章中记录的外部来源。
+**配置参考来源与项目适配：** 下表中的“参考文章”指 [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](002_消费记录分库分表、不停机数据迁移、ES%20改造/99_参考资料/999_Canal%20同步%20MySQL%20binlog%20到%20ES_参考文章.md) 的“三、HA 模式”；“007”指 [`007_Canal 同步 MySQL binlog 到 ES（Canal Server 处理逻辑）.md`](007_Canal%20同步%20MySQL%20binlog%20到%20ES（Canal%20Server%20处理逻辑）.md) 的“快速入门”和“当前方案参考来源”。[CSDN 原文](https://blog.csdn.net/qq_45132989/article/details/131186939) 为参考文章中记录的外部来源。
 
 | 配置内容 | 参考位置 | 项目适配及边界 |
 | --- | --- | --- |
@@ -159,7 +159,7 @@ canal.instance.filter.regex = ^eas\\.consume_record_(0[1-9]|1[0-6])$
 
 Adapter 采用 TCP 模式，通过 ZooKeeper 找到活动 Server，再用 `instance` 指定要订阅的任务。
 
-**参考来源：** [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](999_Canal%20同步%20MySQL%20binlog%20到%20ES_%E5%8F%82%E8%80%83%E6%96%87%E7%AB%A0.md) 的“三、HA 模式 / 四、canal-adapter 部署”正文明确使用 `mode: tcp`、填写 `canal.tcp.zookeeper.hosts`、注释 `canal.tcp.server.host`，随后重启 Adapter。本文沿用这一接入方式，ZooKeeper 地址改为项目占位地址，单任务 `test` 按已确认业务拓扑改为 `db0`、`db1`。原文为 Canal 1.1.6 示例，项目仍按 1.1.7 核对；正文部署步骤未明确 Adapter 进程部署数量和自身故障转移方式，架构图核验边界见第六节。
+**参考来源：** [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](002_消费记录分库分表、不停机数据迁移、ES%20改造/99_参考资料/999_Canal%20同步%20MySQL%20binlog%20到%20ES_参考文章.md) 的“三、HA 模式 / 四、canal-adapter 部署”正文明确使用 `mode: tcp`、填写 `canal.tcp.zookeeper.hosts`、注释 `canal.tcp.server.host`，随后重启 Adapter。本文沿用这一接入方式，ZooKeeper 地址改为项目占位地址，单任务 `test` 按已确认业务拓扑改为 `db0`、`db1`。原文为 Canal 1.1.6 示例，项目仍按 1.1.7 核对；正文部署步骤未明确 Adapter 进程部署数量和自身故障转移方式，架构图核验边界见第六节。
 
 **连接优先级：** 1.1.7 TCP 连接器在 `canal.tcp.server.host` 非空时优先创建直连客户端；否则才使用 `canal.tcp.zookeeper.hosts` 创建集群客户端。因此本方案保留 ZooKeeper 配置，并要求核对最终生效配置中没有非空直连地址覆盖该路径。`canal.tcp.batch.size` 是连接器读取的批量参数，示例 500 不是已验证的生产取值。
 
@@ -461,7 +461,7 @@ canalSession.ack(batchId);
 
 ### 六、Adapter 接入 Server 高可用方案（参考文章）
 
-本节按用户确认，采用参考文章的 Adapter HA 接入方式，说明正常订阅、Server 故障后的重连及恢复验收。**参考来源：** [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](999_Canal%20同步%20MySQL%20binlog%20到%20ES_%E5%8F%82%E8%80%83%E6%96%87%E7%AB%A0.md) 的“三、HA 模式 / 四、canal-adapter 部署”；Server 故障重新选主的总体思路来自同文“三、HA 模式 / 一、zookeeper 部署”。原文为 Canal 1.1.6 示例，项目仍使用 1.1.7，实际加载、重连和恢复结果待验证。
+本节按用户确认，采用参考文章的 Adapter HA 接入方式，说明正常订阅、Server 故障后的重连及恢复验收。**参考来源：** [`999_Canal 同步 MySQL binlog 到 ES_参考文章.md`](002_消费记录分库分表、不停机数据迁移、ES%20改造/99_参考资料/999_Canal%20同步%20MySQL%20binlog%20到%20ES_参考文章.md) 的“三、HA 模式 / 四、canal-adapter 部署”；Server 故障重新选主的总体思路来自同文“三、HA 模式 / 一、zookeeper 部署”。原文为 Canal 1.1.6 示例，项目仍使用 1.1.7，实际加载、重连和恢复结果待验证。
 
 **来源核验边界：** 本轮已核对本地参考文章的正文部署步骤；“一、canal 总览 / 四、canal-HA 架构”的远程图片在浏览器中未能加载，尚未完成图像核验。该图是否补充 Adapter 进程拓扑仍待核查，不能仅据正文未说明就断言全文或图中没有相关内容。下方流程图由项目现有规则与已核对的正文整理，不是原图复刻。
 

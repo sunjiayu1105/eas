@@ -32,7 +32,7 @@ flowchart LR
 
 ## 5 待确认或待验证事项
 
-单机承载两个 destination 的容量、实例隔离和实际 RocketMQ 组件数量仍待部署核对；位点恢复见 [本地位点与单机恢复](<./999_ES改造_Canal Server_Canal Server 同步 binlog 到 RocketMQ_本地位点与单机恢复.md>)。
+单机承载两个 destination 的容量、实例隔离和实际 RocketMQ 组件数量仍待部署核对；位点恢复见 [本地位点与单机恢复](<999_ES改造_Canal Server_Canal Server 同步 binlog 到 RocketMQ_本地位点与单机恢复.md>)。
 
 ## 6 复核记录
 

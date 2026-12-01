@@ -4,7 +4,7 @@
 
 ## 1 已确认规则与适用边界
 
-- 本文只说明事务标记、消息边界和 DDL 等特殊事件；日志解析见 [Entry结构与行事件解析](<./999_ES改造_Canal Server_Canal Server 同步 binlog 到 RocketMQ_Entry结构与行事件解析.md>)，字段格式见 [消息格式与字段边界](<./999_ES改造_Canal Server_Canal Server 同步 binlog 到 RocketMQ_消息格式与字段边界.md>)。
+- 本文只说明事务标记、消息边界和 DDL 等特殊事件；日志解析见 [Entry结构与行事件解析](<999_ES改造_Canal Server_Canal Server 同步 binlog 到 RocketMQ_Entry结构与行事件解析.md>)，字段格式见 [消息格式与字段边界](<999_ES改造_Canal Server_Canal Server 同步 binlog 到 RocketMQ_消息格式与字段边界.md>)。
 - 一条 MQ 消息不直接等同于完整源事务；特殊事件的具体暂停、恢复和隔离策略仍待确认。
 
 ## 2 面试口述精炼版本
