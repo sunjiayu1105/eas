@@ -34,7 +34,7 @@ Markdown 文档的一级标题必须与文档名称保持一致；比较时忽�
 
 ## 7 面试材料文档复核
 
-每次修改面试材料文档后，在提交前，对本次修改的每篇面试材料文档执行一遍 `java-interview-doc-workflow` 的[单篇面试文档复核步骤](C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/review-checks.md)。
+每次新增或修改面试材料时，按[面试材料修改与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-material-change-review.md:1)检查拟稿、复核实际改动并记录结果。
 
 # 技术栈与版本
 
