@@ -38,6 +38,10 @@ Markdown 文档的一级标题必须与文档名称保持一致；比较时忽�
 
 每次修改 `java-interview-doc-edit` 后，必须按 `java-interview-doc-review` 第 1.5 节逐条核对编写细则，确认每项要求由哪个复核步骤检查。[检查复核规则对编写细则的覆盖情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:87)
 
+## 8 Skill 修改规则
+
+修改任何 Skill 时，都必须遵守[Skill 编写规范](/C:/Users/Administrator/.codex/skills/skill-writing-rules/SKILL.md:5)。
+
 # 技术栈与版本
 
 发行日期按下列官方发布记录的日期记载，不按项目接入时间或网页最近更新时间计算。Java 8 使用首次正式发布（GA）日期，不代表某个 8u 更新版本；GitHub 来源使用 Release 发布时间，不使用后续编辑或评论时间。
