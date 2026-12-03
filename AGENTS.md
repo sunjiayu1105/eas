@@ -40,7 +40,7 @@ Markdown 文档的一级标题必须与文档名称保持一致；比较时忽�
 
 ## 8 Skill 修改规则
 
-修改任何 Skill 时，都必须遵守[Skill 编写规范](/C:/Users/Administrator/.codex/skills/skill-writing-rules/SKILL.md:5)。
+每次修改任何 Skill 后，都必须执行 `skill-writing-rules` 第 1.5 节[变更检查与逐项确认](/C:/Users/Administrator/.codex/skills/skill-writing-rules/SKILL.md:45)。
 
 # 技术栈与版本
 
