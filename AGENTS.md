@@ -36,11 +36,9 @@ Markdown 文档的一级标题必须与文档名称保持一致；比较时忽�
 
 每次修改已有的 Java 面试材料前，先读取 [java-interview-general-rules](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md)，并按其中规定的时点执行适用于本次修改的规则。
 
-修改 [java-interview-doc-edit](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md)、[java-interview-doc-edit](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md) 引用的 Skill 或其他内容，或修改 [java-interview-doc-review](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md) 本复核规则后，必须在提交前主动执行[复核规则覆盖检查](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:229)。逐条核对整份编写细则，确认每项要求由哪个复核步骤检查，并按该节规定反馈结果。
-
 ## 8 Skill 修改规则
 
-每次修改任何 Skill 后，都必须执行 [skill-writing-rules](/C:/Users/Administrator/.codex/skills/skill-writing-rules/SKILL.md) 第 1.5 节[变更检查与逐项确认](/C:/Users/Administrator/.codex/skills/skill-writing-rules/SKILL.md:45)。
+每次修改名称以 `java-interview` 开头的 Skill 后，提交前执行 `java-interview-skill-writing-rules` 中的[变更检查与逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:45)。
 
 # 技术栈与版本
 
