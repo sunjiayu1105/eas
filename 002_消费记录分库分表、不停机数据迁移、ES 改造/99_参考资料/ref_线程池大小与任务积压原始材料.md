@@ -126,7 +126,7 @@
 
 ## 原始笔记的核对说明
 
-1. 算例中的 19 个线程是压测起点。实际配置还需要根据高峰负载、可用算力和下游余量验证。[迁移并发度估算](<../03_在线历史迁移/005_在线历史迁移_迁移限速.md>)
+1. 算例中的 19 个线程是压测起点。实际配置还需要根据高峰负载、可用算力和下游余量验证。
 2. Java 8 的 SynchronousQueue 容量为零，要求直接交接任务。未指定容量的 LinkedBlockingQueue 默认容量为 Integer.MAX_VALUE，持续积压有耗尽堆内存的风险。[Java 8 SynchronousQueue](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/SynchronousQueue.html) · [Java 8 LinkedBlockingQueue](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/LinkedBlockingQueue.html)
 3. 有界队列已满时，运行中的线程池先尝试增建工作线程。达到最大线程数或无法创建线程时才触发拒绝策略。任务最终怎样处理取决于所选策略。[Java 8 ThreadPoolExecutor](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ThreadPoolExecutor.html)
 
