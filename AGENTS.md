@@ -34,7 +34,7 @@ Markdown 文档的一级标题必须与文档名称保持一致；比较时忽�
 
 ## 7 Java 面试材料修改规则
 
-每次修改已有的 Java 面试材料前，先读取 [java-interview-general-rules](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md)，并按其中规定的时点执行适用于本次修改的规则。
+每次修改已有的 Java 面试材料前，先读取[面试材料通用规则](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:6)，并按其中规定的时点执行适用于本次修改的规则。
 
 ## 8 修改名称以 `java-interview` 开头的 Skill
 
