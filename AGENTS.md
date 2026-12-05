@@ -38,9 +38,9 @@ Markdown 文档的一级标题必须与文档名称保持一致；比较时忽�
 
 ## 8 修改名称以 `java-interview` 开头的 Skill
 
-每次修改名称以 `java-interview` 开头的 Skill 时，拟定的规则须符合 `java-interview-skill-writing-rules` 中的 [Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:5)。
+每次修改名称以 `java-interview` 开头的 Skill 时，拟定的规则须符合 [java-interview-skill-writing-rules](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md) 中的 [Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:5)。
 
-每次修改名称以 `java-interview` 开头的 Skill 后，提交前执行 `java-interview-skill-writing-rules` 中的[变更检查与逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:89)。
+每次修改名称以 `java-interview` 开头的 Skill 后，提交前执行 [java-interview-skill-writing-rules](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md) 中的[变更检查与逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:89)。
 
 # 技术栈与版本
 
