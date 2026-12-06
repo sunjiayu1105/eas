@@ -36,13 +36,23 @@ Markdown 文档的一级标题必须与文档名称保持一致；比较时忽�
 
 单独修改一篇 Java 面试材料时，遵循 java-interview-doc-workflow 的[日常文档维护](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:122)。
 
-## 8 修改名称以 `java-interview` 开头的 Skill
+## 8 修改 `java-interview-*` Skill
+
+### 8.1 起草规则
 
 每次修改名称以 `java-interview` 开头的 Skill 时，拟定的规则须符合 [java-interview-skill-writing-rules](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md) 中的 [Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:5)。
 
-1. **修改后检查** 每次将修改写入 `java-interview-*` Skill 文件后、提交前，调用 [java-interview-skill-change-review](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:5)，按该 Skill 确定检查范围，并对照编写规范逐份复核。
-2. **逐项确认** 发现需要修改的问题时，先报告总数，再每次与用户核对一项。
-3. **交付说明** 明确说明修改后是否调用了 `java-interview-skill-change-review`、实际检查了哪些内容，以及是否发现需要修改的问题。若只阅读了规范或遍历了文件，如实说明实际完成范围。
+### 8.2 提交前复核
+
+将修改写入 Skill 文件后、提交前，调用 [java-interview-skill-change-review](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:5)，按该 Skill 确定检查范围，并对照编写规范逐份复核。
+
+### 8.3 逐项确认问题
+
+发现需要修改的问题时，先报告总数，再逐项与用户核对，每次一项。
+
+### 8.4 交付时报告结果
+
+明确说明修改后是否调用了 [java-interview-skill-change-review](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:49)、实际检查了哪些内容，以及是否发现需要修改的问题。若只阅读了规范或遍历了文件，如实说明实际完成范围。
 
 # 技术栈与版本
 
