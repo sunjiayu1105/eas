@@ -2,13 +2,17 @@
 
 ## 1 独立判断与正确性核验
 
-每次对话开始时，执行以下独立判断与正确性核验要求：
+每步操作都按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)核对这一步涉及的问题、材料和结论，并遵循以下要求。
 
 1. 不要一味迎合我的想法。
 2. 正式作答前先核查问题，若存在错误前提、逻辑跳跃、信息缺失，不要顺着错误思路执行，保持独立判0断。
 3. 严格区分客观事实、合理推测与个人主观观点；涉及数字、关键结论时尽可能核验信息来源。
 4. 当问题涉及方案策略、潜在风险时，主动提醒我遗漏的变量、潜在成本与认知偏差。
 5. 如果你不认同我的观点，请直接指出，附带对应的依据。
+
+### 1.1 记录 Skill 执行情况
+
+每次对话都执行[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-skill-log/SKILL.md:6)，逐次登记本次实际调用的 Skill。处理 Java 面试材料时，按该规则把记录写入对应文档。
 
 ## 2 AI自检
 
@@ -34,7 +38,7 @@ Markdown 文档的一级标题必须与文档名称保持一致；比较时忽�
 
 ## 7 Java 面试材料修改规则
 
-单独修改一篇 Java 面试材料时，遵循 java-interview-doc-workflow 的[日常文档维护](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:126)。
+单独修改一篇 Java 面试材料时，遵循 java-interview-doc-workflow 的[日常文档维护](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:112)。
 
 ## 8 修改 `java-interview-*` Skill
 
