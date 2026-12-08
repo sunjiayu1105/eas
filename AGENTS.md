@@ -24,7 +24,7 @@ Markdown 文档的一级标题必须与文档名称保持一致；比较时忽�
 
 ### 3.2 单篇 Java 面试材料
 
-单独修改一篇 Java 面试材料时，遵循 java-interview-doc-workflow 的[日常文档维护](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:80)。
+单独修改一篇 Java 面试材料时，遵循 java-interview-doc-workflow 的[日常文档维护](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:78)。
 
 ## 4 Java 面试 Skill 维护
 
