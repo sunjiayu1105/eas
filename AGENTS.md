@@ -12,7 +12,7 @@
 
 ## 2 单篇 Java 面试材料整理与复核
 
-单独修改一篇 Java 面试材料时，遵循 [java-interview-single-doc-revision 的单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)。
+单独修改一篇 Java 面试材料时，遵循 [java-interview-single-doc-revision-and-follow-up 的单篇整理、复核与追问](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision-and-follow-up/SKILL.md:6)。
 
 ## 3 Java 面试 Skill 维护
 
