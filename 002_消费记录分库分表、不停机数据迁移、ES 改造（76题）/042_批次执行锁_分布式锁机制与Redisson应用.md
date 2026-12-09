@@ -36,7 +36,7 @@ Redis 分布式锁的核心是把锁状态放在所有实例都能访问的 Redi
 
 **本功能对分布式锁的应用**
 
-批次 ID 生成锁键，例如 `migration:batch:{batchId}`。两个实例同时请求同一批次时使用相同锁键，只有一个实例能继续执行。获取失败立即退出，避免两个实例同时搬运同一批次。执行线程在初始化或读取恢复进度前取得锁，持锁完成分页、保存游标和收尾，持锁线程在 `finally` 中释放锁。
+批次 ID 生成锁键，例如 `migration:batch:{batchId}`。两个实例同时请求同一批次时使用相同锁键，在锁仍有效时，只有一个持有者能成功取得同一批次的锁。获取失败立即退出，避免两个实例同时搬运同一批次。执行线程在初始化或读取恢复进度前取得锁，持锁完成分页、保存游标和收尾，持锁线程在 `finally` 中释放锁。
 
 无参数 `tryLock()` 采用 Redisson watchdog 自动续期，客户端会为持有者安排续期任务。若调用时显式传入正租期，Redisson 3.17.7 采用指定租期。自动续期须在当前租期结束前由 Redis 校验持有者并成功延长有效期。[Redisson 3.17.7 发布源码](https://repo.maven.apache.org/maven2/org/redisson/redisson/3.17.7/redisson-3.17.7-sources.jar)
 
@@ -64,18 +64,18 @@ try {
 
 ## 整理结果
 
-2026-12-09 19:21:42 第 2–4 节补入固定租期、自动续期条件和失效后果，修正加锁早于初始化的时序。
+2026-12-09 20:01:29 调整口述或详细方案中的适用条件。
 
 ## 复核结果
 
-2026-12-09 19:22:41 已核对固定租期与自动续期分支、持有者校验及失效条件。保留连接、解锁与数据库隔离的联调边界。
+2026-12-09 20:01:29 对照正式题目复核口述及关联材料。本题的判断依据是：固定正租期和自动续期分支分别核对，失锁后的隔离另行验证。
 
 ## Skill 执行记录
 
-1. 2026-12-09 19:21:42 java-interview-answer-doc-update
-2. 2026-12-09 19:21:42 java-interview-single-doc-revision
-3. 2026-12-09 19:21:42 java-interview-doc-edit
-4. 2026-12-09 19:21:42 java-interview-writing-rules
-5. 2026-12-09 19:21:42 java-interview-skill-log
-6. 2026-12-09 19:22:41 java-interview-doc-review
-7. 2026-12-09 19:22:41 java-interview-answer-self-check
+1. 2026-12-09 20:01:29 java-interview-single-doc-revision
+2. 2026-12-09 20:01:29 java-interview-fact-check
+3. 2026-12-09 20:01:29 java-interview-doc-edit
+4. 2026-12-09 20:01:29 java-interview-writing-rules
+5. 2026-12-09 20:01:29 java-interview-skill-log
+6. 2026-12-09 20:01:29 java-interview-doc-review
+7. 2026-12-09 20:01:29 java-interview-answer-self-check

@@ -48,13 +48,18 @@ RocketMQ 已收到消息，为什么 Canal 重启后还可能再次发送同一�
 
 ## 整理结果
 
-2026-12-09 11:04:52 已按正式清单核对第 021 题，更新本轮题序和引用。
+2026-12-09 20:01:28 现有口述已覆盖本题判断，保留原文。
 
 ## 复核结果
 
-2026-12-09 11:04:55 已逐项核对第 021 题的正式题干、编号、一级标题和答题入口。
+2026-12-09 20:01:28 对照正式题目复核口述及关联材料。本题的判断依据是：消息已送达而采集进度尚未可靠保存时可能重放。
 
 ## Skill 执行记录
 
-- 2026-12-09 11:04:52 java-interview-answer-doc-update
-- 2026-12-09 11:04:52 java-interview-single-doc-revision
+1. 2026-12-09 20:01:28 java-interview-single-doc-revision
+2. 2026-12-09 20:01:28 java-interview-fact-check
+3. 2026-12-09 20:01:28 java-interview-doc-edit
+4. 2026-12-09 20:01:28 java-interview-writing-rules
+5. 2026-12-09 20:01:28 java-interview-skill-log
+6. 2026-12-09 20:01:28 java-interview-doc-review
+7. 2026-12-09 20:01:28 java-interview-answer-self-check

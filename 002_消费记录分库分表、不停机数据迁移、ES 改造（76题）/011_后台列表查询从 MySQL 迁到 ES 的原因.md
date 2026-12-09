@@ -81,13 +81,18 @@ ES 的 `refresh_interval` 为 3 秒，表示新写入数据等待刷新后才具
 
 ## 整理结果
 
-2026-12-09 11:04:52 已按正式清单核对第 011 题，更新本轮题序和引用。
+2026-12-09 20:01:27 现有口述已覆盖本题判断，保留原文。
 
 ## 复核结果
 
-2026-12-09 11:04:54 已逐项核对第 011 题的正式题干、编号、一级标题和答题入口。
+2026-12-09 20:01:27 对照正式题目复核口述及关联材料。本题的判断依据是：可容忍延迟的跨商户列表查 ES，最终状态读当前主写库。
 
 ## Skill 执行记录
 
-- 2026-12-09 11:04:52 java-interview-answer-doc-update
-- 2026-12-09 11:04:52 java-interview-single-doc-revision
+1. 2026-12-09 20:01:27 java-interview-single-doc-revision
+2. 2026-12-09 20:01:27 java-interview-fact-check
+3. 2026-12-09 20:01:27 java-interview-doc-edit
+4. 2026-12-09 20:01:27 java-interview-writing-rules
+5. 2026-12-09 20:01:27 java-interview-skill-log
+6. 2026-12-09 20:01:27 java-interview-doc-review
+7. 2026-12-09 20:01:27 java-interview-answer-self-check
