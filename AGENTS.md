@@ -42,7 +42,7 @@ Markdown 文档的一级标题必须与文档名称保持一致；比较时忽�
 
 ### 4.4 交付时报告结果
 
-明确说明修改后是否调用了 [java-interview-skill-change-review](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:49)、实际检查了哪些内容，以及是否发现需要修改的问题。若只阅读了规范或遍历了文件，如实说明实际完成范围。
+明确说明修改后是否调用了 [java-interview-skill-change-review](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:59)、实际检查了哪些内容，以及是否发现需要修改的问题。若只阅读了规范或遍历了文件，如实说明实际完成范围。
 
 ## 5 验证、提交与回复
 
