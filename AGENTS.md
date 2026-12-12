@@ -10,9 +10,9 @@
 4. 当问题涉及方案策略、潜在风险时，主动提醒我遗漏的变量、潜在成本与认知偏差。
 5. 如果你不认同我的观点，请直接指出，附带对应的依据。
 
-## 2 单篇 Java 面试材料整理与复核
+## 2 Java 面试材料修改
 
-单独修改一篇 Java 面试材料时，遵循 [java-interview-single-doc-revision-and-review 的单篇文档整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision-and-review/SKILL.md:6)。
+修改 Java 面试材料时，遵循 [java-interview-question-doc-maintenance](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-maintenance/SKILL.md:6)。
 
 ## 3 Java 面试 Skill 维护
 
